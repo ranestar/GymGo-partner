@@ -13,12 +13,10 @@ A Flutter mobile application built for gym owners/partners, sharing a Firebase b
 ## Tech Stack
 - **Framework:** Flutter (Dart)
 - **Backend & Database:** Firebase Core, Firebase Authentication, Cloud Firestore
-- **Scanner:** `mobile_scanner`
->>>>>>> 523bedf509f3552929b0cc4ccc4e613c4177dd3a
+- **Android Studio
 
 
 
-This project is a starting point for a Flutter application.
 
 A few resources to get you started if this is your first Flutter project:
 
